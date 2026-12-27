@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portal Veicular - Informações</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eef4fc;
+  color: #102747;
+}
+
+header {
+  background: #061f48;
+  color: white;
+  padding: 23px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.logo span {
+  color: #168cf0;
+}
+
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 35px 18px;
+}
+
+.hero {
+  background: white;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 8px 30px #12345b12;
+}
+
+.warning {
+  color: #d71920;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: clamp(36px, 7vw, 55px);
+  line-height: 1.05;
+  margin-bottom: 24px;
+}
+
+.highlight {
+  background: #d71920;
+  color: white;
+display: block;
+text-decoration: none;
+cursor: pointer;
+  padding: 17px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.infraction {
+  border: 1px solid #d5e2f4;
+  border-radius: 16px;
+  margin-top: 30px;
+  padding: 25px;
+  line-height: 1.6;
+  font-size: 17px;
+  background: #fbfdff;
+}
+
+.infraction h2 {
+  font-size: 21px;
+  margin-bottom: 18px;
+  color: #082b60;
+}
+
+.regularize {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.regularize h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.payment {
+  display: block;
+  background: #062d68;
+  color: white;
+  padding: 23px 15px;
+  border-radius: 16px;
+  text-decoration: none;
+  font-size: 19px;
+  font-weight: bold;
+  text-align: center;
+  transition: .2s;
+}
+
+.payment:hover {
+  background: #104b9c;
+}
+
+.identification {
+  margin-top: 24px;
+  text-align: center;
+  color: #50647d;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+footer {
+  background: #061f48;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  line-height: 1.7;
+}
+
+footer small {
+  color: #c5d6ed;
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 20px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .hero {
+    padding: 22px 17px;
+  }
+
+  .infraction {
+    padding: 19px;
+    font-size: 16px;
+  }
+
+  .regularize h2 {
+    font-size: 26px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    PORTAL <span>VEICULAR</span>
+  </div>
+  <div>Consulta veicular</div>
+</header>
+
+<main>
+
+<section class="hero">
+
+  <div class="warning">
+    ⚠ INFORMAÇÃO SOBRE INFRAÇÃO
+  </div>
+
+  <h1>Pendência<br>veicular</h1>
+
+  <a class="highlight"
+   href="https://smtr-pix.vercel.app/pagar.html"
+   target="_blank"
+   rel="noopener noreferrer">
+  PAGAR MULTA →
+</a>
+
+  <section class="infraction">
+
+    <h2>Informações sobre a infração</h2>
+
+    <p>
+      Foi constatado, conforme registro da fiscalização,
+      que o condutor dirigia sem a devida atenção e sem
+      os cuidados indispensáveis à segurança no trânsito,
+      caracterizando a infração prevista no artigo 169
+      do Código de Trânsito Brasileiro.
+    </p>
+
+    <p style="margin-top:18px">
+      O não pagamento prejudicará o licenciamento do veiculo.
+    </p>
+
+  </section>
+
+  <section class="regularize">
+
+    <h2>Regularize sua situação</h2>
+
+    <p>Regularize sua situação!</p>
+
+  </section>
+
+  <div class="identification">
+    Serviço público de informação.<br>
+    Cana oficial da Secretaria Municipal De Transportes.
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+  <strong>PORTAL VEICULAR</strong><br>
+  <small>
+    Informações e transparência.<br>
+    Prefeitura Do Rio de Janeiro.
+  </small>
+</footer>
+
+</body>
+</html>
